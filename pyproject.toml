@@ -1,0 +1,23 @@
+[project]
+name = "twitchplay"
+version = "0.1.0"
+description = "Let Twitch or YouTube live chat play a game: chat messages in, game events out"
+readme = "README.md"
+requires-python = ">=3.15"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "requests",
+]
+
+[project.scripts]
+twitchplay = "twitchplay.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
